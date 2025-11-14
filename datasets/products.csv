@@ -1,0 +1,101 @@
+product_id,product_name,category_id,price,stock_quantity,supplier,description
+1,Wireless Bluetooth Headphones,1,79.99,150,TechSound Inc,Premium noise-canceling headphones
+2,Smart Watch Series 5,1,299.99,85,WearTech,Fitness tracking and notifications
+3,USB-C Charging Cable 6ft,1,12.99,500,AccessoryPro,Fast charging compatible
+4,Portable Power Bank 20000mAh,1,45.99,200,PowerMax,High capacity portable charger
+5,4K Webcam,1,89.99,120,VisionTech,Professional streaming camera
+6,Men's Cotton T-Shirt,2,19.99,300,FashionHub,Comfortable everyday wear
+7,Women's Yoga Pants,2,34.99,250,ActiveWear Co,Moisture-wicking fabric
+8,Denim Jeans Classic Fit,2,49.99,180,DenimWorks,Premium quality denim
+9,Winter Jacket Insulated,2,129.99,95,OutdoorStyle,Waterproof and warm
+10,Running Shoes,2,89.99,160,SportsFeet,Cushioned athletic footwear
+11,Stainless Steel Cookware Set,3,199.99,75,KitchenPro,10-piece professional set
+12,Coffee Maker Programmable,3,79.99,140,BrewMaster,12-cup capacity
+13,Vacuum Cleaner Cordless,3,249.99,60,CleanTech,Powerful suction technology
+14,Blender High-Speed,3,69.99,110,BlendPro,1000W motor
+15,Air Fryer 5.5 Quart,3,119.99,95,HealthyCook,Oil-free cooking
+16,The Midnight Library,4,14.99,200,PenguinBooks,Bestselling fiction novel
+17,Atomic Habits,4,16.99,180,RandomHouse,Self-improvement guide
+18,Where the Crawdads Sing,4,15.99,150,PutnamBooks,Mystery fiction
+19,Python Programming Guide,4,39.99,100,TechPress,Complete beginner to advanced
+20,The Psychology of Money,4,18.99,130,HarperCollins,Financial wisdom
+21,Yoga Mat Premium,5,29.99,200,FitnessPro,Non-slip exercise mat
+22,Dumbbell Set 20lb,5,79.99,85,StrengthGear,Adjustable weights
+23,Camping Tent 4-Person,5,159.99,50,OutdoorLife,Waterproof family tent
+24,Mountain Bike 27.5 inch,5,499.99,30,CycleTech,21-speed trail bike
+25,Hiking Backpack 50L,5,89.99,70,TrekGear,Durable outdoor pack
+26,Anti-Aging Face Cream,6,34.99,180,BeautyLux,Moisturizing formula
+27,Shampoo & Conditioner Set,6,24.99,220,HairCare Plus,Organic ingredients
+28,Electric Toothbrush,6,59.99,140,OralHealth,Sonic cleaning technology
+29,Makeup Brush Set 12pc,6,29.99,160,GlamTools,Professional quality
+30,Perfume Eau de Parfum,6,79.99,95,FragranceCo,Long-lasting scent
+31,LEGO Building Set 1000pc,7,69.99,100,LEGO Group,Creative construction
+32,Board Game Strategy,7,44.99,120,GameWorks,Family entertainment
+33,Action Figure Collection,7,24.99,180,ToyMasters,Poseable characters
+34,Remote Control Car,7,89.99,75,RCPro,High-speed racing
+35,Puzzle 1000 Pieces,7,19.99,150,PuzzleCraft,Scenic landscape design
+36,Car Phone Mount,8,15.99,250,AutoTech,Universal fit
+37,Motor Oil Synthetic 5W-30,8,29.99,300,LubeMax,5 quart bottle
+38,Car Vacuum Cleaner,8,39.99,130,AutoClean,12V portable
+39,Dash Camera 1080p,8,79.99,90,DriveSafe,Wide angle recording
+40,Tire Pressure Gauge Digital,8,12.99,200,SafeDrive,Accurate readings
+41,Multivitamin Gummies,9,19.99,250,HealthPlus,Daily supplement
+42,Protein Powder Vanilla 2lb,9,39.99,150,FitNutrition,25g protein per serving
+43,Omega-3 Fish Oil,9,24.99,180,WellnessCare,Heart health support
+44,Probiotic Supplement,9,29.99,140,GutHealth,Digestive support
+45,Vitamin D3 5000IU,9,14.99,200,VitalVits,Immune system boost
+46,Wireless Mouse Ergonomic,10,24.99,180,OfficeGear,Comfortable grip
+47,Notebook Pack 5 Subject,10,12.99,300,SchoolSupply,College ruled
+48,Desk Organizer,10,19.99,150,WorkSpace,Multi-compartment
+49,Standing Desk Converter,10,149.99,45,ErgoOffice,Adjustable height
+50,Paper Shredder Cross-Cut,10,69.99,80,SecureDoc,12-sheet capacity
+51,Laptop Stand Aluminum,1,34.99,120,TechDesk,Ventilated design
+52,Mechanical Keyboard RGB,1,109.99,90,GamerGear,Cherry MX switches
+53,External SSD 1TB,1,129.99,110,DataStore,Fast transfer speeds
+54,Wireless Earbuds Pro,1,149.99,140,AudioTech,Active noise cancellation
+55,Smart Home Hub,1,89.99,100,HomeTech,Voice control compatible
+56,Leather Wallet,2,29.99,200,LeatherCraft,RFID blocking
+57,Sunglasses Polarized,2,49.99,160,EyeStyle,UV protection
+58,Baseball Cap Adjustable,2,16.99,250,HeadGear,One size fits all
+59,Backpack Laptop Compartment,2,54.99,140,BagWorks,Water resistant
+60,Dress Shirt Slim Fit,2,39.99,170,StyleHub,Wrinkle-free fabric
+61,Toaster 4-Slice,3,44.99,130,BreakfastPro,Even browning
+62,Microwave Oven 1.1 cu ft,3,129.99,70,CookWave,10 power levels
+63,Electric Kettle 1.7L,3,34.99,150,BoilFast,Auto shut-off
+64,Food Processor 12 Cup,3,99.99,85,ChopMaster,Multiple attachments
+65,Instant Pot 6 Quart,3,89.99,110,PressureCook,7-in-1 functionality
+66,Sapiens A Brief History,4,19.99,140,HarvestBooks,Non-fiction bestseller
+67,Educated A Memoir,4,17.99,120,CrownPublishing,Inspiring true story
+68,Becoming Michelle Obama,4,18.99,160,VikingPress,Presidential memoir
+69,The Silent Patient,4,15.99,180,CeruleanBooks,Psychological thriller
+70,Project Hail Mary,4,16.99,150,RandomHouse,Science fiction adventure
+71,Tennis Racket Professional,5,129.99,55,SportsPro,Carbon fiber frame
+72,Basketball Official Size,5,24.99,140,GameBall,Indoor/outdoor use
+73,Golf Club Set 12pc,5,399.99,25,GolfMasters,Complete beginner set
+74,Swimming Goggles,5,14.99,180,AquaGear,Anti-fog coating
+75,Resistance Bands Set,5,19.99,200,FitBands,5 different strengths
+76,Facial Cleanser Foam,6,16.99,190,SkinCare Pro,Deep cleansing
+77,Hair Dryer Ionic,6,54.99,110,StylePro,Fast drying technology
+78,Nail Polish Set 12 Colors,6,22.99,150,NailArt,Long-lasting formula
+79,Body Lotion Hydrating,6,12.99,220,MoisturePlus,24-hour moisture
+80,Sunscreen SPF 50,6,18.99,170,SunProtect,Broad spectrum
+81,Kids Science Kit,7,39.99,95,EduToys,50 experiments included
+82,Stuffed Animal Teddy Bear,7,19.99,200,CuddleCompany,Soft and huggable
+83,Art Supply Set Drawing,7,34.99,120,ArtistPro,Complete sketching kit
+84,Nerf Blaster,7,29.99,160,BlasterToys,Foam dart shooter
+85,Dollhouse Wooden,7,149.99,40,PlayHomes,3-story design
+86,Car Air Freshener Pack,8,8.99,300,FreshDrive,Assorted scents
+87,Jumper Cables 12 Feet,8,19.99,150,SafeStart,Heavy duty gauge
+88,Car Cover Waterproof,8,49.99,80,ProtectAuto,All weather protection
+89,Steering Wheel Cover,8,14.99,180,ComfortGrip,Leather finish
+90,LED Headlight Bulbs,8,39.99,120,BrightLights,6000K white light
+91,Collagen Peptides Powder,9,34.99,130,HealthBoost,Skin hair nails support
+92,Melatonin 10mg,9,11.99,200,SleepWell,Natural sleep aid
+93,Turmeric Curcumin,9,22.99,160,AntiInflam,Joint support
+94,Biotin Gummies,9,16.99,180,HairGrowth,5000mcg per serving
+95,Apple Cider Vinegar Gummies,9,18.99,150,DetoxPlus,Weight management
+96,Stapler Heavy Duty,10,16.99,170,OfficeMax,50 sheet capacity
+97,File Cabinet 2 Drawer,10,129.99,50,StoragePro,Lockable design
+98,Whiteboard Magnetic 36x24,10,44.99,90,PresentPro,Dry erase surface
+99,Label Maker Portable,10,34.99,110,OrganizeIt,Easy-to-use
+100,Calculator Scientific,10,19.99,200,MathTech,240 functions

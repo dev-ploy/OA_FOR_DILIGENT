@@ -1,0 +1,81 @@
+customer_id,name,email,phone,city,state,country,postal_code,registration_date
+1,John Smith,john.smith@email.com,+1-555-0101,New York,NY,USA,10001,2023-01-15
+2,Emma Johnson,emma.j@email.com,+1-555-0102,Los Angeles,CA,USA,90001,2023-02-20
+3,Michael Brown,m.brown@email.com,+1-555-0103,Chicago,IL,USA,60601,2023-01-25
+4,Sarah Davis,sarah.davis@email.com,+1-555-0104,Houston,TX,USA,77001,2023-03-10
+5,David Wilson,d.wilson@email.com,+1-555-0105,Phoenix,AZ,USA,85001,2023-02-14
+6,Lisa Anderson,lisa.a@email.com,+1-555-0106,Philadelphia,PA,USA,19019,2023-04-05
+7,James Taylor,james.t@email.com,+1-555-0107,San Antonio,TX,USA,78201,2023-01-30
+8,Mary Martinez,mary.m@email.com,+1-555-0108,San Diego,CA,USA,92101,2023-03-22
+9,Robert Garcia,robert.g@email.com,+1-555-0109,Dallas,TX,USA,75201,2023-02-28
+10,Jennifer Rodriguez,jennifer.r@email.com,+1-555-0110,San Jose,CA,USA,95101,2023-04-12
+11,William Lee,william.lee@email.com,+1-555-0111,Austin,TX,USA,78701,2023-01-18
+12,Patricia Walker,patricia.w@email.com,+1-555-0112,Jacksonville,FL,USA,32099,2023-03-15
+13,Christopher Hall,chris.hall@email.com,+1-555-0113,Fort Worth,TX,USA,76101,2023-02-05
+14,Linda Allen,linda.allen@email.com,+1-555-0114,Columbus,OH,USA,43004,2023-04-20
+15,Daniel Young,daniel.y@email.com,+1-555-0115,Indianapolis,IN,USA,46201,2023-01-22
+16,Barbara King,barbara.k@email.com,+1-555-0116,Charlotte,NC,USA,28201,2023-03-08
+17,Matthew Wright,matt.wright@email.com,+1-555-0117,Seattle,WA,USA,98101,2023-02-17
+18,Elizabeth Lopez,elizabeth.l@email.com,+1-555-0118,Denver,CO,USA,80201,2023-04-25
+19,Anthony Hill,anthony.h@email.com,+1-555-0119,Boston,MA,USA,02101,2023-01-28
+20,Nancy Scott,nancy.s@email.com,+1-555-0120,Portland,OR,USA,97201,2023-03-18
+21,Mark Green,mark.green@email.com,+1-555-0121,Nashville,TN,USA,37201,2023-02-22
+22,Susan Adams,susan.adams@email.com,+1-555-0122,Detroit,MI,USA,48201,2023-04-08
+23,Paul Baker,paul.baker@email.com,+1-555-0123,Memphis,TN,USA,38101,2023-01-12
+24,Karen Nelson,karen.n@email.com,+1-555-0124,Louisville,KY,USA,40201,2023-03-28
+25,Steven Carter,steven.c@email.com,+1-555-0125,Baltimore,MD,USA,21201,2023-02-10
+26,Betty Mitchell,betty.m@email.com,+1-555-0126,Milwaukee,WI,USA,53201,2023-04-15
+27,Edward Perez,edward.p@email.com,+1-555-0127,Albuquerque,NM,USA,87101,2023-01-20
+28,Dorothy Roberts,dorothy.r@email.com,+1-555-0128,Tucson,AZ,USA,85701,2023-03-12
+29,Brian Turner,brian.t@email.com,+1-555-0129,Fresno,CA,USA,93650,2023-02-25
+30,Helen Phillips,helen.p@email.com,+1-555-0130,Sacramento,CA,USA,94203,2023-04-18
+31,Kevin Campbell,kevin.c@email.com,+1-555-0131,Kansas City,MO,USA,64101,2023-01-26
+32,Sandra Parker,sandra.p@email.com,+1-555-0132,Mesa,AZ,USA,85201,2023-03-20
+33,Ronald Evans,ronald.e@email.com,+1-555-0133,Atlanta,GA,USA,30301,2023-02-15
+34,Ashley Edwards,ashley.e@email.com,+1-555-0134,Omaha,NE,USA,68101,2023-04-22
+35,Jason Collins,jason.c@email.com,+1-555-0135,Miami,FL,USA,33101,2023-01-08
+36,Kimberly Stewart,kim.stewart@email.com,+1-555-0136,Oakland,CA,USA,94601,2023-03-25
+37,Jeff Morris,jeff.morris@email.com,+1-555-0137,Minneapolis,MN,USA,55401,2023-02-18
+38,Deborah Rogers,deborah.r@email.com,+1-555-0138,Tulsa,OK,USA,74101,2023-04-10
+39,Gary Reed,gary.reed@email.com,+1-555-0139,Cleveland,OH,USA,44101,2023-01-16
+40,Donna Cook,donna.cook@email.com,+1-555-0140,Wichita,KS,USA,67201,2023-03-14
+41,Larry Morgan,larry.m@email.com,+1-555-0141,Arlington,TX,USA,76001,2023-02-08
+42,Carol Bell,carol.bell@email.com,+1-555-0142,New Orleans,LA,USA,70112,2023-04-28
+43,Joe Murphy,joe.murphy@email.com,+1-555-0143,Bakersfield,CA,USA,93301,2023-01-24
+44,Ruth Bailey,ruth.bailey@email.com,+1-555-0144,Tampa,FL,USA,33601,2023-03-16
+45,Frank Rivera,frank.r@email.com,+1-555-0145,Honolulu,HI,USA,96801,2023-02-12
+46,Sharon Cooper,sharon.c@email.com,+1-555-0146,Anaheim,CA,USA,92801,2023-04-05
+47,Scott Richardson,scott.r@email.com,+1-555-0147,Santa Ana,CA,USA,92701,2023-01-30
+48,Michelle Cox,michelle.cox@email.com,+1-555-0148,Corpus Christi,TX,USA,78401,2023-03-22
+49,Raymond Howard,ray.howard@email.com,+1-555-0149,Riverside,CA,USA,92501,2023-02-20
+50,Laura Ward,laura.ward@email.com,+1-555-0150,Lexington,KY,USA,40507,2023-04-16
+51,Thomas Torres,thomas.t@email.com,+1-555-0151,Stockton,CA,USA,95201,2023-01-14
+52,Cynthia Peterson,cynthia.p@email.com,+1-555-0152,Pittsburgh,PA,USA,15201,2023-03-10
+53,Jerry Gray,jerry.gray@email.com,+1-555-0153,Cincinnati,OH,USA,45201,2023-02-24
+54,Kathleen Ramirez,kathleen.r@email.com,+1-555-0154,Anchorage,AK,USA,99501,2023-04-12
+55,Dennis James,dennis.j@email.com,+1-555-0155,Henderson,NV,USA,89001,2023-01-19
+56,Amy Watson,amy.watson@email.com,+1-555-0156,Greensboro,NC,USA,27401,2023-03-06
+57,Walter Brooks,walter.b@email.com,+1-555-0157,Plano,TX,USA,75023,2023-02-16
+58,Shirley Kelly,shirley.k@email.com,+1-555-0158,Newark,NJ,USA,07101,2023-04-20
+59,Patrick Sanders,patrick.s@email.com,+1-555-0159,Lincoln,NE,USA,68501,2023-01-28
+60,Angela Price,angela.p@email.com,+1-555-0160,Orlando,FL,USA,32801,2023-03-24
+61,Harold Bennett,harold.b@email.com,+1-555-0161,Irvine,CA,USA,92602,2023-02-11
+62,Teresa Wood,teresa.w@email.com,+1-555-0162,Chula Vista,CA,USA,91909,2023-04-26
+63,Carl Barnes,carl.barnes@email.com,+1-555-0163,Fort Wayne,IN,USA,46801,2023-01-22
+64,Brenda Ross,brenda.r@email.com,+1-555-0164,Jersey City,NJ,USA,07302,2023-03-18
+65,Arthur Henderson,arthur.h@email.com,+1-555-0165,Durham,NC,USA,27701,2023-02-14
+66,Pamela Coleman,pamela.c@email.com,+1-555-0166,St. Petersburg,FL,USA,33701,2023-04-08
+67,Ryan Jenkins,ryan.jenkins@email.com,+1-555-0167,Laredo,TX,USA,78040,2023-01-10
+68,Jacqueline Perry,jackie.p@email.com,+1-555-0168,Buffalo,NY,USA,14201,2023-03-28
+69,Albert Powell,albert.p@email.com,+1-555-0169,Madison,WI,USA,53701,2023-02-22
+70,Marie Long,marie.long@email.com,+1-555-0170,Lubbock,TX,USA,79401,2023-04-14
+71,Joshua Patterson,joshua.p@email.com,+1-555-0171,Chandler,AZ,USA,85224,2023-01-17
+72,Janet Hughes,janet.h@email.com,+1-555-0172,Scottsdale,AZ,USA,85250,2023-03-11
+73,Eugene Flores,eugene.f@email.com,+1-555-0173,Reno,NV,USA,89501,2023-02-26
+74,Katherine Washington,katherine.w@email.com,+1-555-0174,Norfolk,VA,USA,23501,2023-04-19
+75,Ralph Butler,ralph.butler@email.com,+1-555-0175,Winston-Salem,NC,USA,27101,2023-01-13
+76,Sara Simmons,sara.s@email.com,+1-555-0176,North Las Vegas,NV,USA,89030,2023-03-15
+77,Jack Foster,jack.foster@email.com,+1-555-0177,Irving,TX,USA,75014,2023-02-09
+78,Janice Gonzales,janice.g@email.com,+1-555-0178,Garland,TX,USA,75040,2023-04-23
+79,Peter Bryant,peter.bryant@email.com,+1-555-0179,Fremont,CA,USA,94536,2023-01-27
+80,Judy Alexander,judy.a@email.com,+1-555-0180,San Bernardino,CA,USA,92401,2023-03-21
